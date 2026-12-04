@@ -4,6 +4,7 @@
 let
   buildInputs = with pkgs; [
     dotnetCorePackages.sdk_10_0
+    jq
     omnisharp-roslyn
     nuget-to-json
     # stdenv.cc

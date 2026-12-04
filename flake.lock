@@ -2,11 +2,11 @@
   "nodes": {
     "nixpkgs": {
       "locked": {
-        "lastModified": 1793341285,
-        "narHash": "sha256-Y1CiZ4SoBUjLQyQM/pY+rS2dXD3CHLPstF0lmOc73D4=",
+        "lastModified": 1796087880,
+        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "1c89083e451e891152365b799595cf7790a43325",
+        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
         "type": "github"
       },
       "original": {
@@ -23,11 +23,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1793564912,
-        "narHash": "sha256-Htu4VSswZnBwIiMWKAGXKV/0aieIgt/M+UZNmA27i/Q=",
+        "lastModified": 1796163215,
+        "narHash": "sha256-78d5JYFhp5vRlHm9RIRNiChI5ykzPvx7nT9y8tsLDmU=",
         "owner": "mmuffins",
         "repo": "ProcessTrackerCLI",
-        "rev": "aa3c737fa7f6010beacef1786e778871cca21447",
+        "rev": "e664814728cffdcc8348cabe95ed2a6cad34b2cc",
         "type": "github"
       },
       "original": {

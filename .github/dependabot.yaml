@@ -9,6 +9,14 @@ updates:
     directory: "/"
     schedule:
       interval: "monthly"
+    # Keep the EF Core and SQLite stack on 10.x while targeting .NET 10.
+    ignore:
+      - dependency-name: "Microsoft.EntityFrameworkCore*"
+        versions: ["[11.0.0-0,)"]
+      - dependency-name: "Microsoft.Data.Sqlite*"
+        versions: ["[11.0.0-0,)"]
+      - dependency-name: "EFCore.BulkExtensions*"
+        versions: ["[11.0.0-0,)"]
     groups:
       all-dependencies:
         patterns:
